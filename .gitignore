@@ -1,0 +1,57 @@
+# Generated audio files
+*.aac
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.flac
+
+# Work directories
+audiobook_work/
+tts_work/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ML models cache (large files)
+*.ckpt
+*.bin
+*.safetensors
+
+# Hugging Face cache
+~/.cache/huggingface/

@@ -1,0 +1,21 @@
+# AudioBook Generator - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core ML/AI
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.36.0
+
+# TTS & Speech
+openai-whisper>=20231117
+datasets>=2.16.0
+scipy>=1.11.0
+
+# Audio Processing
+pydub>=0.25.1
+
+# Optional: Coqui TTS for voice cloning
+# TTS>=0.22.0
+
+# Optional: Additional audio formats
+# soundfile>=0.12.0
